@@ -2,7 +2,7 @@
 
 在现代的开发环境中，代理服务已经成为了跨越网络障碍、提升开发效率的重要工具。而对于Python开发者而言，**ViewTurbo代理**无疑是最好的选择之一！
 
-## [为什么选择 ViewTurbo 代理？](https://viewturbo.github.io/web)
+## [为什么选择 ViewTurbo 代理？](https://viewturbo.net)
 
 1. **极速访问**  
    ViewTurbo代理提供了超快的网络速度，特别适合需要频繁联网操作的Python开发项目。不论是从国内访问国外资源，还是需要进行API请求，ViewTurbo都能提供高效、稳定的连接。
